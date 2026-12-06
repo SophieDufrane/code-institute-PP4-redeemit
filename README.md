@@ -1,22 +1,14 @@
 # RedeemIt - Your Employee Recognition Platform
 
+**Note**: The live demo is no longer available. This project was originally deployed on Heroku and has since been taken offline. The full source code remains available in this repository, and the app can be run locally.
+
 ## 1. **Introduction**
 
-[RedeemIt](https://redemption-website-ec86c7604627.herokuapp.com/) is a mock employee recognition platform inspired by the solutions offered by [Workhuman](https://www.workhuman.com). It allows employees to view their points balance, browse a catalogue of gift cards, and redeem rewards. Administrators can manage the catalogue and access to employee profile (personal information, point balances…), ensuring a structured and efficient rewards process.  
+RedeemIt is a mock employee recognition platform inspired by the solutions offered by [Workhuman](https://www.workhuman.com). It allows employees to view their points balance, browse a catalogue of gift cards, and redeem rewards. Administrators can manage the catalogue and access to employee profile (personal information, point balances…), ensuring a structured and efficient rewards process.  
 
 Built using the **Django framework**, this project serves as a learning and portfolio exercise, demonstrating full-stack development skills in designing a functional and user-friendly web application.  
 
 ![Mockup](images-documentation/readme_images/mockup_responsive.png)
-
-## Demo Login
-
-To test the app easily:
-
-**Username:** `sam.redeemington`  
-**Password:** `sampass123`
-
-The test account has points available so you can explore the full authentification (login - logout) and reward redemption process.
-
 
 ## 2. **User Experience - UX**
 
