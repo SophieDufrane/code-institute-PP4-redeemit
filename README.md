@@ -835,7 +835,19 @@ Follow these steps to fork, clone, and work on the project:
   - Press `Enter`.
   - Navigate to the newly cloned repository directory: `cd` and the repository name.
 
-## 7. Credit
+## 7. Restoring the Project
+
+The live deployment has been taken offline. To run or redeploy the project with its original demo content:
+
+1. Copy `env.example.py` to `env.py` and fill in the values (database URL, secret key, Cloudinary URL).
+2. Install dependencies: `pip install -r requirements.txt`
+3. Apply migrations: `python manage.py migrate`
+4. Load the demo data: `python manage.py loaddata fixtures/redemption_data.json`
+5. If deploying to a new host, add its domain to `ALLOWED_HOSTS` and `CSRF_TRUSTED_ORIGINS` in `settings.py`.
+
+The fixture contains the reward catalogue, an admin account and a demo employee account with their redemption history. Catalogue images are hosted on Cloudinary, so the same Cloudinary account is required for them to display.
+
+## 8. Credit
 
 ### **Content & Resources**
 All written content in this project was created by me, with occasional adjustments using **ChatGPT** for clarity and flow—particularly for gift card descriptions, terms & conditions, and brand presentations.

@@ -1,0 +1,473 @@
+[
+  {
+    "model": "auth.user",
+    "fields": {
+      "password": "pbkdf2_sha256$600000$Sgb1P8kYIUQHFsfwft9YEG$X0KurNX2W/VRjNmqlTOehp++/rh/z1TlzfP1BPeXbAc=",
+      "last_login": "2025-04-19T07:59:33.903Z",
+      "is_superuser": true,
+      "username": "dufranesophie",
+      "first_name": "Sophie",
+      "last_name": "Dufrane",
+      "email": "sophie@email.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2025-01-31T12:35:01Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "fields": {
+      "password": "pbkdf2_sha256$600000$4W5ajRum3XmJNmkXQ5b5ou$Om0LeXbC0JKVqsZBqAce1L0xzgPO1UUc1lUfRrz66AE=",
+      "last_login": "2026-09-09T16:20:11.558Z",
+      "is_superuser": false,
+      "username": "sam.redeemington",
+      "first_name": "Sam",
+      "last_name": "Redeemington",
+      "email": "sam.redeemington@email.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2025-04-19T07:59:15Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "sites.site",
+    "fields": {
+      "domain": "example.com",
+      "name": "example.com"
+    }
+  },
+  {
+    "model": "account.emailaddress",
+    "pk": 9,
+    "fields": {
+      "user": [
+        "sam.redeemington"
+      ],
+      "email": "sam.redeemington@email.com",
+      "verified": false,
+      "primary": true
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 9,
+    "fields": {
+      "reward_name": "Amazon",
+      "slug": "amazon",
+      "points_cost": 1500,
+      "description": "Use this gift card to shop from a vast selection of products, including electronics, books, fashion, and more. Valid for purchases on Amazon. No expiration date.",
+      "image": "image/upload/v1736540589/yz09nmf8poarddpq2zwm.webp",
+      "image_description": "Image description not provided",
+      "stock_quantity": 92,
+      "reward_value": "50.00",
+      "reward_terms_and_conditions": "Gift cards are non-refundable and cannot be exchanged for cash.\r\nLost or stolen gift cards cannot be replaced.\r\nGift cards cannot be used to purchase other gift cards.\r\nThe balance on the card must be used before the expiration date (if applicable).\r\nRedeemable for millions of products on AmazonÆs website. Restrictions may apply based on the region."
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 10,
+    "fields": {
+      "reward_name": "Arnotts",
+      "slug": "arnotts",
+      "points_cost": 3000,
+      "description": "Treat yourself to luxury fashion, homeware, and beauty products at Arnotts, IrelandÆs largest and longest-established department store. Valid in-store and online.",
+      "image": "image/upload/v1736540573/vanlbcxqnhkzrz0vuemn.webp",
+      "image_description": "Image description not provided",
+      "stock_quantity": 75,
+      "reward_value": "100.00",
+      "reward_terms_and_conditions": "Gift cards are non-refundable and cannot be exchanged for cash.\r\nLost or stolen gift cards cannot be replaced.\r\nGift cards cannot be used to purchase other gift cards.\r\nThe balance on the card must be used before the expiration date (if applicable).\r\nGift cards are valid in-store for luxury goods, homeware, and more. Cannot be used for restaurant purchases."
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 11,
+    "fields": {
+      "reward_name": "Gym+Coffee",
+      "slug": "gymcoffee",
+      "points_cost": 1500,
+      "description": "Elevate your active lifestyle with high-quality athleisure wear from Gym+Coffee, the leading Irish brand for stylish gym and casual clothing. Redeemable online and in stores.",
+      "image": "image/upload/v1736540559/of1xuudschrjs0g0yvlj.webp",
+      "image_description": "Image description not provided",
+      "stock_quantity": 85,
+      "reward_value": "50.00",
+      "reward_terms_and_conditions": "Gift cards are non-refundable and cannot be exchanged for cash.\r\nLost or stolen gift cards cannot be replaced.\r\nGift cards cannot be used to purchase other gift cards.\r\nThe balance on the card must be used before the expiration date (if applicable).\r\nRedeemable for fitness apparel and accessories. Valid online and in-store."
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 12,
+    "fields": {
+      "reward_name": "Zalando",
+      "slug": "zalando",
+      "points_cost": 1500,
+      "description": "Shop from Europe's leading online fashion platform, Zalando. Enjoy a wide range of clothing, shoes, and accessories from top brands. Redeemable online with no expiry.",
+      "image": "image/upload/v1736540545/mujpn2f5czjqer67ho2g.webp",
+      "image_description": "Image description not provided",
+      "stock_quantity": 150,
+      "reward_value": "50.00",
+      "reward_terms_and_conditions": "Gift cards are non-refundable and cannot be exchanged for cash.\r\nLost or stolen gift cards cannot be replaced.\r\nGift cards cannot be used to purchase other gift cards.\r\nThe balance on the card must be used before the expiration date (if applicable).\r\nValid for fashion and accessories. Redeemable online in participating regions."
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 13,
+    "fields": {
+      "reward_name": "Decathlon",
+      "slug": "decathlon",
+      "points_cost": 1500,
+      "description": "Gear up for any sport with Decathlon, offering affordable and high-quality sports equipment and apparel. Valid in-store and online across all categories.",
+      "image": "image/upload/v1736540530/j26vfdnxvlsodh9viq8m.webp",
+      "image_description": "Image description not provided",
+      "stock_quantity": 46,
+      "reward_value": "50.00",
+      "reward_terms_and_conditions": "Gift cards are non-refundable and cannot be exchanged for cash.\r\nLost or stolen gift cards cannot be replaced.\r\nGift cards cannot be used to purchase other gift cards.\r\nThe balance on the card must be used before the expiration date (if applicable).\r\nCan be used for all sports gear and equipment purchases. Valid in-store and online."
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 14,
+    "fields": {
+      "reward_name": "Tesco",
+      "slug": "tesco",
+      "points_cost": 1500,
+      "description": "Use the Tesco gift card to purchase groceries, household essentials, and more. Redeemable at Tesco stores across Ireland and online.",
+      "image": "image/upload/v1736540458/mm2s509cahjjcs1o9rmz.webp",
+      "image_description": "Image description not provided",
+      "stock_quantity": 144,
+      "reward_value": "50.00",
+      "reward_terms_and_conditions": "Gift cards are non-refundable and cannot be exchanged for cash.\r\nLost or stolen gift cards cannot be replaced.\r\nGift cards cannot be used to purchase other gift cards.\r\nThe balance on the card must be used before the expiration date (if applicable).\r\nValid for groceries and non-food items. Cannot be used for tobacco, lottery tickets, or fuel."
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 17,
+    "fields": {
+      "reward_name": "L'Occitane",
+      "slug": "loccitane",
+      "points_cost": 900,
+      "description": "Indulge in the finest skincare, body care, and fragrances inspired by the natural beauty of Provence. Discover luxurious gifts and sustainable products that are perfect for self-care or gifting.",
+      "image": "image/upload/v1736540433/qvrqz8nmi5kd1g7l7hy0.png",
+      "image_description": "Image description not provided",
+      "stock_quantity": 297,
+      "reward_value": "30.00",
+      "reward_terms_and_conditions": "Gift cards are non-refundable and cannot be exchanged for cash.\r\nLost or stolen gift cards cannot be replaced.\r\nGift cards cannot be used to purchase other gift cards.\r\nThe balance on the card must be used before the expiration date (if applicable).\r\nGift cards are valid in-store and online in participating regions."
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 18,
+    "fields": {
+      "reward_name": "Sephora",
+      "slug": "sephora",
+      "points_cost": 900,
+      "description": "Unleash your beauty potential with Sephora. Explore a wide range of premium cosmetics, skincare, and fragrances from top brands worldwide. Perfect for beauty enthusiasts and trendsetters.",
+      "image": "image/upload/v1736540405/akivyk9rbszu1ltuevgl.png",
+      "image_description": "Image description not provided",
+      "stock_quantity": 0,
+      "reward_value": "30.00",
+      "reward_terms_and_conditions": "Gift cards are non-refundable and cannot be exchanged for cash.\r\nLost or stolen gift cards cannot be replaced.\r\nGift cards cannot be used to purchase other gift cards.\r\nThe balance on the card must be used before the expiration date (if applicable).\r\nGift cards can be redeemed online and in-store but may not be valid in all countries."
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 19,
+    "fields": {
+      "reward_name": "Currys",
+      "slug": "currys",
+      "points_cost": 1500,
+      "description": "Upgrade your tech game with Currys. Find the latest in electronics, home appliances, and gadgets, all backed by expert advice and exceptional customer service.",
+      "image": "image/upload/v1736540392/wuax20mdb2ms5lk7qqej.png",
+      "image_description": "Image description not provided",
+      "stock_quantity": 83,
+      "reward_value": "50.00",
+      "reward_terms_and_conditions": "Gift cards are non-refundable and cannot be exchanged for cash.\r\nLost or stolen gift cards cannot be replaced.\r\nGift cards cannot be used to purchase other gift cards.\r\nThe balance on the card must be used before the expiration date (if applicable).\r\nValid for purchases in-store and online. Gift cards cannot be used for extended warranties or services."
+    }
+  },
+  {
+    "model": "catalogue.catalogueitem",
+    "pk": 20,
+    "fields": {
+      "reward_name": "Sample",
+      "slug": "sample",
+      "points_cost": 100,
+      "description": "aaaaaaaaaa",
+      "image": "image/upload/v1744188882/eheuq2xq5qzfylqk6pkc.jpg",
+      "image_description": "This is sample",
+      "stock_quantity": 0,
+      "reward_value": "100.00",
+      "reward_terms_and_conditions": "Terms & Conditions"
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 2,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T13:27:38.351Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 4,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T15:59:59.321Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 5,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T16:06:35.022Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 6,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T16:10:20.882Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 7,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T16:39:21.673Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 8,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T16:48:03.606Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 9,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T16:49:18.094Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 10,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T16:55:03.942Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 11,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T16:58:18.373Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 12,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T17:17:27.596Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 13,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "redeemed_on": "2025-02-02T17:18:11.013Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 53,
+    "fields": {
+      "user": [
+        "sam.redeemington"
+      ],
+      "redeemed_on": "2025-04-19T08:02:02.753Z",
+      "total_points_spent": 900
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 54,
+    "fields": {
+      "user": [
+        "sam.redeemington"
+      ],
+      "redeemed_on": "2025-04-24T05:07:39.193Z",
+      "total_points_spent": 1500
+    }
+  },
+  {
+    "model": "catalogue.redemption",
+    "pk": 55,
+    "fields": {
+      "user": [
+        "sam.redeemington"
+      ],
+      "redeemed_on": "2025-04-24T05:08:22.101Z",
+      "total_points_spent": 39000
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 1,
+    "fields": {
+      "redemption": 7,
+      "item": 17,
+      "quantity": 1
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 2,
+    "fields": {
+      "redemption": 8,
+      "item": 17,
+      "quantity": 1
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 3,
+    "fields": {
+      "redemption": 9,
+      "item": 17,
+      "quantity": 1
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 4,
+    "fields": {
+      "redemption": 10,
+      "item": 17,
+      "quantity": 1
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 5,
+    "fields": {
+      "redemption": 11,
+      "item": 17,
+      "quantity": 1
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 6,
+    "fields": {
+      "redemption": 12,
+      "item": 17,
+      "quantity": 1
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 7,
+    "fields": {
+      "redemption": 13,
+      "item": 17,
+      "quantity": 1
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 62,
+    "fields": {
+      "redemption": 53,
+      "item": 17,
+      "quantity": 1
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 63,
+    "fields": {
+      "redemption": 54,
+      "item": 9,
+      "quantity": 1
+    }
+  },
+  {
+    "model": "catalogue.redemptionitem",
+    "pk": 64,
+    "fields": {
+      "redemption": 55,
+      "item": 13,
+      "quantity": 26
+    }
+  },
+  {
+    "model": "home.userprofile",
+    "pk": 1,
+    "fields": {
+      "user": [
+        "dufranesophie"
+      ],
+      "role": "admin",
+      "point_balance": 2800,
+      "join_date": "2025-01-31T12:35:02.003Z"
+    }
+  },
+  {
+    "model": "home.userprofile",
+    "pk": 13,
+    "fields": {
+      "user": [
+        "sam.redeemington"
+      ],
+      "role": "employee",
+      "point_balance": 8648600,
+      "join_date": "2025-04-19T07:59:15.518Z"
+    }
+  }
+]

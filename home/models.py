@@ -45,17 +45,20 @@ class UserProfile(models.Model):
 
 
 @receiver(post_save, sender=User)
-def create_user_profile(sender, instance, created, **kwargs):
+def create_user_profile(sender, instance, created, raw=False, **kwargs):
     """
     Signal to create a UserProfile instance whenever a new User is created.
+    Skipped when loading fixtures (raw=True).
     """
-    if created:
+    if created and not raw:
         UserProfile.objects.create(user=instance)
 
 
 @receiver(post_save, sender=User)
-def save_user_profile(sender, instance, **kwargs):
+def save_user_profile(sender, instance, raw=False, **kwargs):
     """
     Signal to save the UserProfile instance whenever the user is saved.
+    Skipped when loading fixtures (raw=True).
     """
-    instance.userprofile.save()
+    if not raw:
+        instance.userprofile.save()
